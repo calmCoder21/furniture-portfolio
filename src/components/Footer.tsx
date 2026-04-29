@@ -116,8 +116,7 @@ export default function Footer() {
               <div className="flex gap-3 group">
                 <MapPin className="w-5 h-5 text-amber-400 flex-shrink-0 mt-0.5 group-hover:scale-110 transition-transform" />
                 <p className="text-sm text-gray-300 leading-relaxed">
-                  123 Design District<br />
-                  New York, NY 10001
+                  CMC, Around Civil Service university
                 </p>
               </div>
               <div className="flex gap-3 group">
@@ -129,7 +128,7 @@ export default function Footer() {
               <div className="flex gap-3 group">
                 <Phone className="w-5 h-5 text-amber-400 flex-shrink-0 group-hover:scale-110 transition-transform" />
                 <a href="tel:+1234567890" className="text-sm text-gray-300 hover:text-amber-400 transition-colors">
-                  +1 (234) 567-890
+                  +251900000000
                 </a>
               </div>
             </div>
